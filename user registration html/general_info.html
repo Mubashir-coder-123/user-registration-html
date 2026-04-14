@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Registeration Form</h2>
+    <h3>Personal information</h3>
+    <form action="index.html">
+      <label for="first_name">First Name:</label>
+      <input type="text" name="first_name" placeholder="first name" required />
+      <br />
+      <br />
+      <label for="last_name">Last Name:</label>
+      <input type="text" name="last_name" placeholder="last name" required />
+      <br />
+      <br />
+      <label for="email">Email:</label>
+      <input type="email" name="email" placeholder="abc@gmail.com" required />
+      <br />
+      <br />
+      <h5>gender</h5>
+      <label for="male">Male</label>
+      <input type="radio" name="gender" class="gender" required />
+      <br />
+      <br />
+      <label for="female">Female</label>
+      <input type="radio" name="gender" class="gender" required />
+      <br />
+      <br />
+      <h5>Qualification</h5>
+      <input type="checkbox" name="qulification" id="matric" />
+      <label for="matric">Matric |</label>
+
+      <input type="checkbox" name="qulification" id="Inter" />
+      <label for="Inter">Inter |</label>
+
+      <input type="checkbox" name="qulification" id="Under Graduate" />
+      <label for="Under Graduate">Under Graduate |</label>
+
+      <input type="checkbox" name="qulification" id="Graduated" />
+      <label for="Graduated">Graduated |</label>
+
+      <input type="checkbox" name="qulification" id="Masters" />
+      <label for="Masters">Masters |</label>
+      <!-- <h5>Date of birth</h5> -->
+      <br />
+      <br />
+      <label for="DOB">DOB</label>
+      <input type="date" name="DOB" id="DOB" />
+      <br />
+      <br />
+      <label for="PHONE#">Phone Number</label>
+      <input type="number" name="PHONE#" />
+
+      <br />
+      <br />
+      <label for="city">select your city</label>
+      <select name="city" id="city">
+        <option value="karachi">Karachi</option>
+        <option value="hyderabad">Hyderabad</option>
+        <option value="lahore">Lahore</option>
+        <option value="islamabad">Islamabad</option>
+      </select>
+
+      <br />
+      <br />
+
+      <label for="address">Address</label>
+      <textarea name="address" id="address" cols="30" rows="5"></textarea>
+      <br />
+      <br />
+
+      <label for="student_image">Upload your image: </label>
+      <input
+        type="file"
+        name="student_image"
+        id="student_image"
+        placeholder="choose image"
+      />
+
+      <br />
+      <br />
+
+      <button id="submit">submit</button>
+      <h3>additional functions for sir</h3>
+      <p>
+        this functions are not present in this type of page i am add this to
+        help sir that he change pages in one click
+      </p>
+      <a href="./index.html">Home</a>
+      <br />
+      <a href="./register.html">register</a>
+      <br />
+      <a href="./Contact.html">contact</a>
+      <br />
+      <a href="./signin.html">signin</a>
+    </form>
+  </body>
+</html>
